@@ -24,3 +24,9 @@ SETTING->GO!->MAX
 1111 1110 = FE GO!
 
 ```
+
+# Howto retrieve tracked and untracked files from Git Stash
+```
+git stash save -u
+git stash pop
+```
