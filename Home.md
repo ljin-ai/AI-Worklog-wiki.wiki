@@ -1,6 +1,12 @@
 # Evaluate USB-UART switch for USB connector debug #181
 * Enable PB13 for USB UART Command `g b 13 h u s`
 
+# Enable/Disable UiPanel
+* Dustin 5: Disable PD30 UiPanel: `g d 30 h f c`
+* Dustin 5: Enable PD30 UiPanel: `g d 30 h f s`
+* Dustin 6+: Disable PC13 UiPanel: `g c 13 h f c`
+* Dustin 6+: Enable PC13 UiPanel: `g c 13 h f s`
+
 # Key Map
 
 ```
